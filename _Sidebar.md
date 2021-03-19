@@ -5,4 +5,8 @@
   * [Information Commands](Information-Commands)
   * [Moderation Commands](Moderation-Commands)
   * [Utility Commands](Utility-Commands)
-![](https://raw.githubusercontent.com/SkyBlockDev/malil-akairo/main/resources/squarepfp.png)
+  
+
+<p align="center">
+ <img width="512" height="512" src="https://raw.githubusercontent.com/SkyBlockDev/malil-akairo/main/resources/squarepfp.png">
+</p>
