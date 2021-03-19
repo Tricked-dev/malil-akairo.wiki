@@ -1,5 +1,6 @@
 * [home](Home)
-  * [privacy](privacy) 
+  * [privacy](privacy)
+  * [Parhs Notes](Patch-notes)
 * [Commands](Command-info)
   * [General Commands](General-Commands)
   * [Fun Commands](Fun-Commands)
