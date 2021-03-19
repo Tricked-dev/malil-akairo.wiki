@@ -1,5 +1,6 @@
 * [home](Home)
-* [Commands](Command-info])
+  *[privacy](privicy) 
+* [Commands](Command-info)
   * [General Commands](General-Commands)
   * [Fun Commands](Fun-Commands)
   * [Information Commands](Information-Commands)
