@@ -1,1 +1,1 @@
-[Patch notes](patch-notes)
+![](https://raw.githubusercontent.com/SkyBlockDev/malil-akairo/main/resources/squarepfp.png)
