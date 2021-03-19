@@ -27,6 +27,6 @@ Also this will only remove your ID from our database. It will not refresh events
 *****
 Questions?
 
-If you have any questions about the data protection rights, feel free to contact us via:
-E-Mail: trickedcodes@tutanota.com
+If you have any questions about the data protection rights, feel free to contact us via:  
+E-Mail: trickedcodes@tutanota.com  
 Discord Server: [here](https://discord.gg/mY8zTARu4g)
