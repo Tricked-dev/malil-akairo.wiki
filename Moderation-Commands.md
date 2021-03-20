@@ -16,6 +16,22 @@
 * ban @mention
 * ban 
 
+## lock
+
+### Aliases
+
+* lock, unlock, lockchannel
+
+### Information
+
+* Locks a given channel
+
+### Example
+
+* lock  
+* unlock  
+* lock #general  
+
 ## clear
 
 ### Aliases
