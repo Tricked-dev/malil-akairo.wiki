@@ -4,8 +4,8 @@
 > To view the list of commands in discord you can use \*help
 > So where are you waiting for give malil a try
 
-> List of awesome commands you can use in your server if you invite malil
-
+> List of awesome commands you can use in your server if you invite malil 
+-------
 ### **Fun**
 
 -   8ball : Ask your question
@@ -15,7 +15,7 @@
 -   UWU : uwufy's some text
 -   Mock : mOcK WhEn lIfE LeTs yOu dOwN
 -   Clap : 👏clap👏
--   Pp : shows you pp size\*\*
+-   Pp : shows you pp size
 
 ### **general**
 
@@ -60,6 +60,12 @@
 
 > ### Github command preview:
 > ![Github command preview](https://imgur.com/tALvIXY.png)
+
+> ### Fedora command preview:
+> ![Fedora command preview](https://i.imgur.com/QzNyHTG.png)
+
+> ### Quote command preview:
+> ![Quote command preview](https://i.imgur.com/Jo8CnhR.png)
 
 [![Discord Bots](https://top.gg/api/widget/status/749020331187896410.svg?noavatar=true)](https://top.gg/bot/749020331187896410)[![Discord Bots](https://top.gg/api/widget/servers/749020331187896410.svg?noavatar=true)](https://top.gg/bot/749020331187896410)[![Discord Bots](https://top.gg/api/widget/upvotes/749020331187896410.svg?noavatar=true)](https://top.gg/bot/749020331187896410)[![Discord Bots](https://top.gg/api/widget/owner/749020331187896410.svg?noavatar=true)](https://top.gg/bot/749020331187896410)[![Discord](https://discord.com/api/guilds/748956745409232945/embed.png)](https://discord.gg/mY8zTARu4g)
 ![uptime](https://img.shields.io/badge/uptime-99%25-brightgreen)

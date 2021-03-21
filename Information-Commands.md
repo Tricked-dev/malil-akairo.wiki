@@ -2,62 +2,61 @@
 
 ### Aliases
 
-* av, avatar
+-   av, avatar
 
 ### Information
 
-* get the users avatar
+-   get the users avatar
 
 ### Example
 
-* av ^
-* av @mention
-* av 
-* avatar ^
-* avatar @mention
-* avatar 
+-   av ^
+-   av @mention
+-   av
+-   avatar ^
+-   avatar @mention
+-   avatar
 
 ## lyrics
 
 ### Aliases
 
-* lyrics, lyc
+-   lyrics, lyc
 
 ### Information
 
-* Get the lyrics of a song
+-   Get the lyrics of a song
 
 ### Example
 
-* lyc rapgod
-* lyrics gangster paradise
+-   lyc rapgod
+-   lyrics gangster paradise
 
 ## server
 
 ### Aliases
 
-* server
+-   server
 
 ### Information
 
-* Shows some info about this discord server
+-   Shows some info about this discord server
 
 ### Example
 
-* server
+-   server
 
 ## stats
 
 ### Aliases
 
-* st, stats
+-   st, stats
 
 ### Information
 
-* Shows some statistics about the bot
+-   Shows some statistics about the bot
 
 ### Example
 
-* st
-* stats
-
+-   st
+-   stats
