@@ -85,20 +85,6 @@
 
 * mock hello guys this
 
-## pp
-
-### Aliases
-
-* pp
-
-### Information
-
-* gets your pp size
-
-### Example
-
-* pp ^
-
 ## uwu
 
 ### Aliases
