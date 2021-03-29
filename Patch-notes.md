@@ -1,8 +1,12 @@
+### 03-29
+
+> add raw command
+
 ### 03-27
 
 > Added clone emoji command
 
-### 03-20 
+### 03-20
 
 > Added lock/unlock command
 

@@ -1,17 +1,30 @@
-## emoji
+## clone
 
 ### Aliases
 
-* emoji, ej
+* clone, steal
 
 ### information
 
-* get info about a emoji
+* steal a emoji
 
 ### Example
 
-* emoji &lt; your emoji &gt;
-* emoji &lt; your nitro emoji &gt;
+* clone :weirchamp:
+
+## raw
+
+### Aliases
+
+* raw
+
+### information
+
+* sends the raw content of your message
+
+### Example
+
+* raw :weirdchamp: @user etc
 
 ## decode
 
