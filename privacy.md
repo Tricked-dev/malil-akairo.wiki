@@ -13,7 +13,7 @@ To store your iq.
 ### How do we use your data?
 
 We use this data to:  
-To display access data about the iq/pp command
+To display access data about the iq command
 
 ### How do we store your data?
 
@@ -25,7 +25,7 @@ We store the data on a raspberry pi in the netherlands
 
 In short: Yes!  
 However, we want to point out that your data is crucial for the bot to operate correctly. If you, for what ever reason, decide that you want your **data deleted**  
-Your iq/pp command will reset
+Your iq command will reset
 
 ### That said; If you want that we erase your data you have the following options:
 
