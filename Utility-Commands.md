@@ -2,131 +2,116 @@
 
 ### Aliases
 
-* clone, steal
+-   clone, steal
 
 ### information
 
-* steal a emoji
+-   steal a emoji
 
 ### Example
 
-* clone :weirchamp:
+-   clone :weirchamp:
 
 ## raw
 
 ### Aliases
 
-* raw
+-   raw
 
 ### information
 
-* sends the raw content of your message
+-   sends the raw content of your message
 
 ### Example
 
-* raw :weirdchamp: @user etc
+-   raw :weirdchamp: @user etc
 
 ## decode
 
 ### Aliases
 
-* decode, decrypt
+-   decode, decrypt
 
 ### Information
 
-* decode some text with hex, utf8, utf16le/ucs2, base64 in it
+-   decode some text with hex, utf8, utf16le/ucs2, base64 in it
 
 ### Example
 
-* decode 7265656565
-* decode cmVlZWU=
+-   decode 7265656565
+-   decode cmVlZWU=
 
 ## encode
 
 ### Aliases
 
-* encode, encrypt
+-   encode, encrypt
 
 ### Information
 
-* encode some text with hex, utf8, utf16le/ucs2, base64 encoding
+-   encode some text with hex, utf8, utf16le/ucs2, base64 encoding
 
 ### Example
 
-* encde reee
-* encrypt reee
+-   encde reee
+-   encrypt reee
 
 ## invite
 
 ### Aliases
 
-* invite, inv
+-   invite, inv
 
 ### Information
 
-* Get the link to invite malil to your server
+-   Get the link to invite malil to your server
 
 ### Example
 
-* inv
-* invite
+-   inv
+-   invite
 
 ## poll
 
 ### Aliases
 
-* poll
+-   poll
 
 ### Information
 
-* Hold a poll currently there are only yes or no answers
+-   Hold a poll currently there are only yes or no answers
 
 ### Example
 
-* poll are cats good?
+-   poll are cats good?
 
 ## prefix
 
 ### Aliases
 
-* prefix
+-   prefix
 
 ### Information
 
-* Get the current prefix of the bot or change it
+-   Get the current prefix of the bot or change it
 
 ### Example
 
-* prefix
-* prefix !
-* prefix pog
+-   prefix
+-   prefix !
+-   prefix pog
 
 ## quote
 
 ### Aliases
 
-* qt quote
+-   qt quote
 
 ### Information
 
-* Takes your message link and sends the message again
+-   Takes your message link and sends the message again
 
 ### Example
 
-* qt [https://discord.com/channels/748956745409232945/811240979918618634/813038781653188609](https://discord.com/channels/748956745409232945/811240979918618634/813038781653188609)
-* quote [https://discord.com/channels/748956745409232945/811240979918618634/813002591024840714](https://discord.com/channels/748956745409232945/811240979918618634/813002591024840714)
-
-## snipe
-
-### Aliases
-
-* snipe
-
-### Information
-
-* Snipe a deleted message
-
-### Example
-
-* snipe
-
+-   qt [https://discord.com/channels/748956745409232945/811240979918618634/813038781653188609](https://discord.com/channels/748956745409232945/811240979918618634/813038781653188609)
+-   quote [https://discord.com/channels/748956745409232945/811240979918618634/813002591024840714](https://discord.com/channels/748956745409232945/811240979918618634/813002591024840714)
