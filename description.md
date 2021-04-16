@@ -1,8 +1,9 @@
 # MALIL
 
 > Malil is a must have **all in one** bot with tons of commands to enjoy!  
-> To view the list of commands in discord you can use \*help.
+> To view the list of commands in discord you can use \*help.  
 > So, what are you waiting for? Give Malil a try!
+> Malil also has slash commands
 
 > List of awesome commands you can use in your server if you invite Malil:
 
